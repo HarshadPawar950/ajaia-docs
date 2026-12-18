@@ -2,7 +2,7 @@
 
 A small full-stack document editor inspired by Google Docs, built in a 4-hour timebox.
 
-**Live demo:** _LIVE_URL_ (free tier — first load after idle can take ~50 s to wake up)
+**Live demo:** https://ajaia-docs-9ywp.onrender.com (free tier — first load after idle can take ~50 s to wake up)
 
 ## Demo accounts (password for all: `password`)
 
